@@ -20,12 +20,12 @@ FinTrack API is a RESTful backend service for tracking personal income and expen
 - JWT for authentication
 - Postman for API testing
 
-## Architecture Overview
+## Architecture Overview:
 
 The application follows a modular Express architecture.
 Routes handle HTTP concerns, servises encapsulate business logic, and database access is centralized using PostgreSQL connection pooling.
 
-## Setup & Installation
+## Setup & Installation:
 
 1. Clone the repository:
    git clone https://github.com/yourusername/fintrack-api.git
