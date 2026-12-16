@@ -75,21 +75,21 @@ GET => localhost:3100/api/transactions
 GET => localhost:3100/api/transactions/summaries
 DELETE => localhost:3100/api/transactions/delete/:id
 
-### Budgets
+### Budgets:
 
 POST => localhost:3100/api/budgets
 GET => localhost:3100/api/budgets
 GET => localhost:3100/api/budgets/reports
 
-### Monthly Reports
+### Monthly Reports:
 
 GET => localhost:3100/api/reports/monthly?month=1&year=2026
 
-## Screenshort
+## Screenshort:
 
 ![Register] (public/images/Register Screenshot .png)
 ![Login] (public/images/Login Screenshort.png)
-![Budgets Report] (public/images/Budgets Report Screenshot .png)
-![Monthly Report] (public/images/Monthly Report Screenshot .png)
-![Summaries] (public/images/Summaries Screenshot .png)
-![Transaction] (public/images/Transaction Screenshot .png)
+![Budgets Report] (public/images/BudgetsReportScreenshot.png)
+![Monthly Report] (public/images/Monthly Report Screenshot.png)
+![Summaries] (public/images/Summaries Screenshot.png)
+![Transaction] (public/images/Transaction Screenshot.png)
