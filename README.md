@@ -2,7 +2,7 @@
 
 FinTrack API is a RESTful backend service for tracking personal income and expenses, featuring JWT authentication, category-based budgeting and monthly financial reports.
 
-## Features
+## Features:
 
 - User authentication with JWT
 - Income and expense tracking
@@ -11,7 +11,7 @@ FinTrack API is a RESTful backend service for tracking personal income and expen
 - Pagination for large datasets
 - PostgreSQL database with relational constraints
 
-## Tech Stack
+## Tech Stack:
 
 - Node.js
 - Express.js
