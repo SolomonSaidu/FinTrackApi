@@ -39,7 +39,7 @@ Routes handle HTTP concerns, servises encapsulate business logic, and database a
 4. Start the server:
    npm run dev
 
-## Environment Variables
+## Environment Variables:
 
 DB_USER=postgres
 DB_PASS=db_password
@@ -48,7 +48,7 @@ DB_PORT=5000
 DB_NAME=db_name
 SECRET_KEY=your_jwt_secret
 
-## Database Setup
+## Database Setup:
 
 Ensure PostgreSQL is running locally.
 
@@ -59,16 +59,16 @@ Run the SQL scripts provided in the project to create tables.
 
 ## API Usage
 
-### register and login
+### register and login:
 
 POST => localhost:3100/api/register
 GET => localhost:3100/api/login
 
-### profile
+### profile:
 
 GET => localhost:3100/api/me
 
-### Transactions -- Add and Get transactions
+### Transactions -- Add and Get transactions:
 
 POST => localhost:3100/api/transactions
 GET => localhost:3100/api/transactions
